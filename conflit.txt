@@ -1,2 +1,6 @@
+HEAD
 Bonjour depuis la branche principale
+
+Bonjour depuis la branche secondaire
+ conflit-secondaire
 Bienvenue dans notre formation
