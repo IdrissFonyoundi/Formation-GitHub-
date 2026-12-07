@@ -1,2 +1,2 @@
-Bonjour Git
+Bonjour depuis la branche principale
 Bienvenue dans notre formation
